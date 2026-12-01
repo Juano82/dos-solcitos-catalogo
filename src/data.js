@@ -180,7 +180,7 @@ export async function cargarProductos() {
   const colCantidad = indice('cantidad', 'stock')
   const colObservacion = indice('observacion')
   const columnasTalles = headers.flatMap((header, columna) => {
-    if (columna < 5 || columna > 16 || !header) return []
+    if (columna < 5 || columna > 17 || !header) return []
     return [{ columna, talle: rows[0][columna].replace(/^\uFEFF/, '').trim() }]
   })
   const columnasImagen = headers
